@@ -1,5 +1,5 @@
 Subject ID,Sex,"Age, yrs",Diagnosis,Dysarthria,,Lesion; side
-,,,,"Onset, days","Severity, out of 37",
+,,,,"Onset, days","Severity, out of 36",
 SP01,f,76,Stroke,22,34,Unilateral; left
 SP02,m,51,Stroke,3,33,Unilateral; right
 SP03,m,57,Stroke,2,34,Unilateral; right
