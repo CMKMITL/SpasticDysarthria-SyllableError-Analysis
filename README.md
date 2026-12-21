@@ -53,18 +53,18 @@ Each unaccepted or absent target syllable counts as one error. Each additional-s
 
 Normalized scores equal raw errors divided by target syllable count. Additional errors are included, so scores are not clipped at 1. The pooled score is the sum of raw errors across all four sentences divided by 34.
 
-### Participant data for Table 1
+### Participant-level demographic data for Table 1
 
 [Demo_samples.csv](data/Demo_samples.csv) contains demographic and clinical data for 37 patients with spastic dysarthria and 37 controls. The notebooks run without this file.
 
-The first two rows are headers. Rows 3–76 contain one record per participant. The last three rows explain the codes and onset interval.
+The first two rows are headers.
 
 - Subject IDs beginning with `SP` indicate patients and `CT` indicates controls. To match the transcription file, use three digits (for example, `SP01` becomes `SP001`). Match by ID because the numbering has gaps.
 - `f` means female, `m` means male, and `na` means the field does not apply to controls.
 - Age is in years. Onset is the number of days from symptom onset to speech recording. The speech intelligibility score is out of 37.
 - Diagnosis and lesion side describe the underlying condition and the side of the lesion.
 
-For Table 1, use the sample standard deviation for age and exclusive quartiles (Excel `QUARTILE.EXC`) for onset and severity.
+For Table 1, use the sample standard deviation for age and quartiles for onset and severity.
 
 ## Statistical methods
 
