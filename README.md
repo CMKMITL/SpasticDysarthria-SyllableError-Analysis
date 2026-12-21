@@ -53,6 +53,19 @@ Each unaccepted or absent target syllable counts as one error. Each additional-s
 
 Normalized scores equal raw errors divided by target syllable count. Additional errors are included, so scores are not clipped at 1. The pooled score is the sum of raw errors across all four sentences divided by 34.
 
+### Participant data for Table 1
+
+[Demo_samples.csv](data/Demo_samples.csv) contains demographic and clinical data for 37 patients with spastic dysarthria and 37 controls. The notebooks run without this file.
+
+The first two rows are headers. Rows 3–76 contain one record per participant. The last three rows explain the codes and onset interval.
+
+- Subject IDs beginning with `SP` indicate patients and `CT` indicates controls. To match the transcription file, use three digits (for example, `SP01` becomes `SP001`). Match by ID because the numbering has gaps.
+- `f` means female, `m` means male, and `na` means the field does not apply to controls.
+- Age is in years. Onset is the number of days from symptom onset to speech recording. The speech intelligibility score is out of 37.
+- Diagnosis and lesion side describe the underlying condition and the side of the lesion.
+
+For Table 1, use the sample standard deviation for age and exclusive quartiles (Excel `QUARTILE.EXC`) for onset and severity.
+
 ## Statistical methods
 
 - Score comparisons: two-sided Mann–Whitney tests with Holm correction across four sentences; Shapiro–Wilk normality tests within each group.
@@ -65,8 +78,8 @@ Normalized scores equal raw errors divided by target syllable count. Additional 
 
 ## Scope and reproducibility
 
-The notebooks generate the outputs listed above. Table 1 requires restricted clinical data, and Supplementary Table S1 requires separate repeat-transcription inputs. Figure 1, Supplementary Figure S1, and the formatted transcription excerpt in Supplementary Table S2 are not generated here. The public CSV provides the transcriptions underlying Table S2.
+The notebooks generate the outputs listed above. The participant file supplies the data for Table 1. Supplementary Table S1 requires separate repeat-transcription inputs. Figure 1, Supplementary Figure S1, and the formatted transcription excerpt in Supplementary Table S2 are not generated here. The public CSV provides the transcriptions underlying Table S2.
 
-Speech recordings and clinical information are not included. Access requests should be directed to the corresponding author or the Chulalongkorn Cognitive Clinical & Computational Neuroscience Center, subject to institutional privacy requirements.
+Original speech recordings are not included. Access requests should be directed to the corresponding author or the Chulalongkorn Cognitive Clinical & Computational Neuroscience Center, subject to institutional privacy requirements.
 
 Use the pinned package versions for reproducibility.

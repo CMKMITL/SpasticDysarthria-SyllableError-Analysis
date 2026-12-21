@@ -1,0 +1,80 @@
+Subject ID,Sex,"Age, yrs",Diagnosis,Dysarthria,,Lesion; side
+,,,,"Onset, days","Severity, out of 37",
+SP01,f,76,Stroke,22,34,Unilateral; left
+SP02,m,51,Stroke,3,33,Unilateral; right
+SP03,m,57,Stroke,2,34,Unilateral; right
+SP04,m,54,Stroke,6,23,Bilateral
+SP05,f,54,Stroke,5,34,Unilateral; left
+SP06,m,69,Multiple sclerosis,5,33,Bilateral
+SP07,m,44,Stroke,1,35,Unilateral; right
+SP08,f,83,Stroke,2,33,Unilateral; left
+SP09,m,68,Stroke,94,34,Unilateral; right
+SP10,f,90,Stroke,91,34,Unilateral; right
+SP11,m,58,Stroke,2,29,Unilateral; right
+SP12,f,63,Brain mass,92,12,Unilateral; left
+SP13,m,91,Stroke,4,29,Unilateral; right
+SP14,m,46,Stroke,98,36,Unilateral; left
+SP15,m,77,Stroke,2,33,Unilateral; right
+SP16,f,37,Stroke,20,34,Unilateral; right
+SP17,m,72,Stroke,77,34,Unilateral; right
+SP18,m,57,Brain mass,101,34,Unilateral; left
+SP19,m,83,Stroke,93,33,Unilateral; left
+SP20,f,67,Stroke,102,34,Unilateral; left
+SP21,m,41,Brain mass,103,32,Bilateral
+SP22,m,59,Stroke,90,33,Unilateral; left
+SP23,m,62,Stroke,90,36,Unilateral; right
+SP24,m,87,Stroke,4,27,Unilateral; left
+SP25,m,80,Brain mass,82,35,Unilateral; left
+SP26,m,64,Stroke,68,35,Unilateral; left
+SP27,m,69,Stroke,1,33,Unilateral; left
+SP28,m,84,Stroke,11,34,Unilateral; left
+SP29,m,57,Stroke,4,34,Unilateral; left
+SP30,m,63,Stroke,3,35,Unilateral; left
+SP31,m,56,Stroke,4,35,Unilateral; left
+SP32,m,64,Stroke,7,34,Unilateral; right
+SP33,m,58,Stroke,97,34,Unilateral; right
+SP34,m,66,Stroke,2,36,Unilateral; left
+SP35,m,71,Stroke,5,34,Unilateral; left
+SP36,f,70,Stroke,5,34,Unilateral; left
+SP37,m,72,Stroke,4,32,Bilateral
+CT01,m,62,na,na,na,na
+CT02,f,60,na,na,na,na
+CT04,f,74,na,na,na,na
+CT05,f,65,na,na,na,na
+CT06,m,70,na,na,na,na
+CT07,f,63,na,na,na,na
+CT08,f,62,na,na,na,na
+CT09,f,73,na,na,na,na
+CT10,f,60,na,na,na,na
+CT11,m,78,na,na,na,na
+CT12,m,69,na,na,na,na
+CT13,f,83,na,na,na,na
+CT14,m,77,na,na,na,na
+CT15,m,57,na,na,na,na
+CT16,m,52,na,na,na,na
+CT17,m,54,na,na,na,na
+CT18,m,58,na,na,na,na
+CT19,m,55,na,na,na,na
+CT20,f,58,na,na,na,na
+CT21,m,74,na,na,na,na
+CT22,m,61,na,na,na,na
+CT23,m,54,na,na,na,na
+CT24,m,56,na,na,na,na
+CT25,m,70,na,na,na,na
+CT26,f,40,na,na,na,na
+CT27,m,72,na,na,na,na
+CT28,m,53,na,na,na,na
+CT29,m,43,na,na,na,na
+CT30,m,45,na,na,na,na
+CT31,m,58,na,na,na,na
+CT32,m,74,na,na,na,na
+CT33,m,66,na,na,na,na
+CT34,m,63,na,na,na,na
+CT35,m,73,na,na,na,na
+CT36,m,41,na,na,na,na
+CT37,m,77,na,na,na,na
+CT38,m,68,na,na,na,na
+,,,,,,
+f = female,,,,,,
+m = male,,,,,,
+"Onset = time from symptom onset to speech recording, in days.",,,,,,
